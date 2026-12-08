@@ -1,0 +1,14 @@
+Project Title: Flora studio
+
+Student 1:
+
+Name-Surname: Yaren Kaya
+Student ID: 24351535017
+Department: Management Information System
+
+
+Student 2:
+
+Name-Surname: Hilal Karakaş
+Student ID: 24351535019
+Department: Management Information System

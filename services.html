@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flora Studio — Services</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Flora Studio</a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About &amp; Care</a></li>
+          <li><a href="services.html" aria-current="page">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <h2>Our Services</h2>
+      <p class="section-subtitle">Choose a style category or request a custom arrangement.</p>
+
+      <div class="info-grid">
+      <article class="panel">
+        <span class="badge">From $45</span>
+        <h3 style="margin-top: 8px;">Seasonal Bouquets</h3>
+        <p class="muted">Fresh, airy designs with classic garden textures.</p>
+        <ul style="margin: 12px 0 0 18px; color: var(--muted); font-size: 0.92rem;">
+          <li>Same-day İstanbul delivery</li>
+          <li>Eco-friendly kraft &amp; linen wrap</li>
+          <li>Complimentary handwritten card</li>
+        </ul>
+      </article>
+
+      <article class="panel">
+        <span class="badge">From $65</span>
+        <h3 style="margin-top: 8px;">Orchid Arrangements</h3>
+        <p class="muted">Modern ceramic pairings featuring long-living Phalaenopsis.</p>
+        <ul style="margin: 12px 0 0 18px; color: var(--muted); font-size: 0.92rem;">
+          <li>Single or double-stem Phalaenopsis</li>
+          <li>Handcrafted matte ceramic pots</li>
+          <li>Detailed plant care card included</li>
+        </ul>
+      </article>
+
+      <article class="panel">
+        <span class="badge">From $42</span>
+        <h3 style="margin-top: 8px;">Terrariums</h3>
+        <p class="muted">Low-maintenance glass gardens designed for steady beauty.</p>
+        <ul style="margin: 12px 0 0 18px; color: var(--muted); font-size: 0.92rem;">
+          <li>Closed moss &amp; succulent ecosystems</li>
+          <li>Minimal watering required</li>
+          <li>Custom glass dome sizes</li>
+        </ul>
+      </article>
+
+      <article class="panel">
+        <span class="badge">Bespoke</span>
+        <h3 style="margin-top: 8px;">Custom Floral Slot</h3>
+        <p class="muted">Reserve a daily bespoke slot via the form on the Home page.</p>
+        <a class="btn btn-secondary" href="index.html#custom-order" style="margin-top: 12px; display: inline-block;">Go to Custom Order</a>
+      </article>
+    </div>
+
+    <div class="panel" style="margin-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
+      <div>
+        <span class="badge">Events &amp; Weddings</span>
+        <h3 style="margin-top: 8px;">Custom Event Styling &amp; Corporate Subscriptions</h3>
+        <p class="muted">Planning an intimate dinner, brand launch, or weekly office floral refresh? Request a tailored quote.</p>
+      </div>
+      <a href="contact.html" class="btn">Request a Quote</a>
+    </div>
+    <div class="panel" style="margin-top: 24px;">
+      <span class="badge">Instant Estimator</span>
+      <h3 style="margin-top: 8px;">Quick Arrangement Price Calculator</h3>
+      <p class="muted" style="margin-bottom: 16px;">Select your style, size, and extras to estimate your order total before booking.</p>
+
+      <div class="info-grid">
+        <div class="form-group">
+          <label for="calcType">Arrangement Type</label>
+          <select id="calcType" onchange="updateEstimate()">
+            <option value="45">Seasonal Bouquet ($45)</option>
+            <option value="65">Orchid Arrangement ($65)</option>
+            <option value="42">Bespoke Terrarium ($42)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="calcSize">Size Upgrade</label>
+          <select id="calcSize" onchange="updateEstimate()">
+            <option value="0">Standard (+$0)</option>
+            <option value="18">Deluxe — 30% More Stems (+$18)</option>
+            <option value="35">Grand — Statement Piece (+$35)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="calcExtra">Optional Add-On</label>
+          <select id="calcExtra" onchange="updateEstimate()">
+            <option value="0">Kraft &amp; Linen Wrap Only (+$0)</option>
+            <option value="15">Handcrafted Glass Vase (+$15)</option>
+            <option value="12">Artisanal Scented Candle (+$12)</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;">
+        <div>
+          <span class="muted">Estimated Total: </span>
+          <strong id="estimateTotal" style="font-size: 1.4rem; color: var(--primary-dark);">$45</strong>
+        </div>
+        <a href="index.html#custom-order" class="btn">Proceed to Order</a>
+      </div>
+    </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Flora Studio — Florist &amp; Flower Shop.</p>
+  </footer>
+  <script>
+  function updateEstimate() {
+    const base = Number(document.getElementById("calcType").value);
+    const size = Number(document.getElementById("calcSize").value);
+    const extra = Number(document.getElementById("calcExtra").value);
+    document.getElementById("estimateTotal").textContent = "$" + (base + size + extra);
+  }
+</script>
+</body>
+</html>

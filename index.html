@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flora Studio — Florist &amp; Flower Shop</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Flora Studio</a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About &amp; Care</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <h1>Handcrafted Botanicals &amp; Bespoke Floral Design</h1>
+        <p>
+          Explore fresh seasonal bouquets, sculptural orchids, and self-sustaining terrariums crafted daily in our studio.
+        </p>
+        <a href="#custom-order" class="btn">Customize Your Order</a>
+      </div>
+
+      <div class="hero-badge" aria-hidden="true">
+        <div class="hero-badge-icon">🌿💐🪴</div>
+        <p class="hero-badge-text">Same-day local studio delivery &amp; custom arrangements</p>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <h2>Floral Collections</h2>
+      <p class="section-subtitle">Filter by category to browse current arrangements and transparent pricing.</p>
+
+      <div class="filter-bar" role="group" aria-label="Filter flowers by category">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="bouquets">Bouquets</button>
+        <button type="button" class="filter-btn" data-filter="orchids">Orchids</button>
+        <button type="button" class="filter-btn" data-filter="terrariums">Terrariums</button>
+      </div>
+
+      <div class="catalog-grid" id="catalogGrid" aria-live="polite"></div>
+    </section>
+
+    <section id="custom-order" class="section">
+      <h2>Custom Arrangement Order</h2>
+      <p class="section-subtitle">Reserve one of our daily bespoke studio slots.</p>
+
+      <div class="order-layout">
+        <div class="panel">
+          <div class="quota-banner" id="quotaBanner" aria-live="polite">
+            <span>Available Daily Slots:</span>
+            <span id="slotsCount">5</span>
+          </div>
+
+          <form id="customOrderForm" novalidate>
+            <div class="form-group">
+              <label for="customerName">Customer Name</label>
+              <input
+                type="text"
+                id="customerName"
+                name="customerName"
+                placeholder="e.g., Ada Lovelace"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="categorySelect">Arrangement Type</label>
+              <select id="categorySelect" name="categorySelect">
+                <option value="Seasonal Bouquet ($45)">Seasonal Bouquet ($45)</option>
+                <option value="White Phalaenopsis Orchid ($65)">White Phalaenopsis Orchid ($65)</option>
+                <option value="Moss &amp; Fern Terrarium ($55)">Moss &amp; Fern Terrarium ($55)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="giftNote">Ribbon &amp; Card Note (Optional)</label>
+              <input type="text" id="giftNote" name="giftNote" placeholder="Happy Birthday!" />
+            </div>
+
+            <button type="submit" class="btn" id="submitOrderBtn">Place Custom Order</button>
+            <p class="feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="panel">
+          <h3>Confirmed Custom Orders</h3>
+          <p class="section-subtitle tight">Live studio queue for today</p>
+
+          <p class="empty-state" id="emptyState">No custom orders placed yet.</p>
+          <ul class="order-list" id="orderList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about-care" class="section">
+      <h2>About Us &amp; Plant Care Guide</h2>
+      <p class="section-subtitle">Sustainable sourcing and simple habits to help your plants thrive.</p>
+
+      <div class="info-grid">
+        <article class="panel">
+          <h3>Our Studio Story</h3>
+          <p class="muted">
+            Founded by local botanical designers, Flora Studio partners with eco-conscious growers to bring long-lasting florals into modern living spaces.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3>Bouquet &amp; Orchid Care</h3>
+          <p class="muted">
+            Trim stems at a 45-degree angle every two days and refresh cool water. Keep orchids in bright, indirect light and water sparingly once a week.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3>Terrarium Care</h3>
+          <p class="muted">
+            Closed terrariums recycle moisture naturally. Mist lightly only when condensation disappears, and avoid direct midday sunlight.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact-preview" class="section">
+      <h2>Visit &amp; Contact Us</h2>
+      <div class="panel">
+        <p><strong>Address:</strong> 42 Botanical Lane, Kadıköy, Istanbul</p>
+        <p><strong>Hours:</strong> Monday – Saturday, 09:00 – 19:00</p>
+        <p><strong>Phone:</strong> +90 (216) 555-0194 | <strong>Email:</strong> hello@florastudio.example</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Flora Studio — Florist &amp; Flower Shop. Web Design Course Project.</p>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
